@@ -97,11 +97,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bipul45-hub/bipul45-hub/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bipul45-hub/bipul45-hub/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/bipul45-hub/bipul45-hub/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
+[![Bipul's Contribution Snake](https://gitshine.com/card/bipul45-hub?layout=snake&theme=dark)](https://gitshine.com/stats/bipul45-hub)
 
 </div>
 
