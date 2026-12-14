@@ -85,11 +85,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bipul45-hub&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bipul45-hub&theme=tokyonight" width="100%" alt="GitHub Contribution Activity" />
 
 </div>
 
----
+
 
 <!-- =============== CONTRIBUTION SNAKE =============== -->
 
@@ -100,8 +100,6 @@
 <img src="https://raw.githubusercontent.com/bipul45-hub/bipul45-hub/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
 </div>
-
----
 
 <!-- =============== LEETCODE =============== -->
 
